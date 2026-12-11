@@ -4,3 +4,4 @@ dist/
 coverage/
 graphify-out/
 .claude/skills/
+.agents/skills/
