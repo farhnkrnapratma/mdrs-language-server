@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo/mdrs-wordmark-lockup-dark.svg">
+    <img src="assets/logo/mdrs-wordmark-lockup.svg" alt="MDRS" width="360">
+  </picture>
+</p>
+
 # MDRS Language Server
 
 [![CircleCI](https://dl.circleci.com/status-badge/img/circleci/stZqvYiNAK17m5zy7ERCb/5iLGfPcwvDync9sXJUExKs/tree/main.svg?style=svg)](https://dl.circleci.com/status-badge/redirect/circleci/stZqvYiNAK17m5zy7ERCb/5iLGfPcwvDync9sXJUExKs/tree/main) [![Coverage](https://codecov.io/gh/farhnkrnapratma/mdrs-language-server/graph/badge.svg)](https://codecov.io/gh/farhnkrnapratma/mdrs-language-server) [![npm](https://img.shields.io/npm/v/%40mdrs%2Flanguage-server?label=npm)](https://www.npmjs.com/package/@mdrs/language-server) [![npm downloads](https://img.shields.io/npm/dm/%40mdrs%2Flanguage-server)](https://www.npmjs.com/package/@mdrs/language-server) ![Node.js](https://img.shields.io/node/v/%40mdrs%2Flanguage-server) ![Types](https://img.shields.io/npm/types/%40mdrs%2Flanguage-server) [![Biome](https://img.shields.io/badge/code_style-Biome-60a5fa?logo=biome)](https://biomejs.dev) [![Conventional Commits](https://img.shields.io/badge/Conventional_Commits-1.0.0-fe5196?logo=conventionalcommits&logoColor=white)](https://www.conventionalcommits.org) [![SemVer](https://img.shields.io/badge/SemVer-2.0.0-blue)](https://semver.org) ![License](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)
