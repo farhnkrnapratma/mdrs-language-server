@@ -1,7 +1,7 @@
 {
     "$schema": "./node_modules/@biomejs/biome/configuration_schema.json",
     "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true, "defaultBranch": "main" },
-    "files": { "ignoreUnknown": true, "includes": ["**", "!**/*.md"] },
+    "files": { "ignoreUnknown": true, "includes": ["**", "!**/*.md", "!assets/**", "!skills-lock.json"] },
     "formatter": {
         "enabled": true,
         "indentStyle": "space",
