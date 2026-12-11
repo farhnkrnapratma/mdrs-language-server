@@ -56,7 +56,7 @@
         "test": "bun test",
         "coverage": "bun test --coverage",
         "prepublishOnly": "bun run check && bun run build && bun run coverage",
-        "prepare": "git config core.hooksPath .githooks || true"
+        "prepare": "bash .githooks/install.sh"
     },
     "publishConfig": {
         "access": "public"
